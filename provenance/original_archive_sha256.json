@@ -1,0 +1,9 @@
+{
+  "joint_generalization_and_structural_evaluation.zip": "cc4218a5585d72a6e1dea15366168ba6c5c74c7c3947643d2b75c41862f06cc7",
+  "context_matched_evaluation.zip": "1bb4b581079e3b2cbc15a74b387e67b16301c9dada1190b49c4dfaca39788d85",
+  "robustness_and_agent_generalization.zip": "d32436911dc6295051697d623f027c05b4082c09654413440842d23fa808c2e5",
+  "benchmark_source_acquisition.zip": "e3ffe1891c9b786d83e7c7f7c5468f7d19e01efbeadafdb60f2e2d766ca1f7c8",
+  "pro_v1_predictive_evaluation.zip": "c706e2995b27c837a1a6a050e97e3e6254672aa051cea6a59981fd39ab88c710",
+  "verified_predictive_evaluation.zip": "4c7436454a57c3e2029dc76dfbe994e2d1c1e6396f597f7f2d8edb7b20cbb0e3",
+  "verified_outcome_audit.zip": "a54c89f251ac0f54e5283a129315f88fc25d636d525602253f65d8d5dd73f026"
+}

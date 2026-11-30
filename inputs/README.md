@@ -1,0 +1,1 @@
+Frozen input and result archives are named by experimental role. Confirm upstream redistribution permissions before publishing these archives. The repository ignore rules exclude input ZIP files from normal Git commits. Distributed and original archive digests are recorded in `provenance/`.

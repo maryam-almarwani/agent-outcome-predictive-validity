@@ -1,0 +1,7 @@
+protocol,cluster,verified_minus_pro_increment,ci_low,ci_high,shared_exact_task_ids,shared_exact_repo_ids,valid_boot,interpretation
+task_grouped,task_id,0.04832267978787841,0.020592441856951787,0.07662395461303487,0,0,1000,Exploratory conditional contrast; not causal
+task_grouped,repo,0.04832267978787841,0.017971067090651976,0.084894092913859,0,0,1000,Exploratory conditional contrast; not causal
+repository_grouped,task_id,0.05441116027996429,0.022970768701911618,0.08305150453668417,0,0,1000,Exploratory conditional contrast; not causal
+repository_grouped,repo,0.05441116027996429,0.009920774501446523,0.07855149921517757,0,0,1000,Exploratory conditional contrast; not causal
+leave_one_repository_out,task_id,0.05475712513107611,0.022293982321466607,0.08427943557564166,0,0,1000,Exploratory conditional contrast; not causal
+leave_one_repository_out,repo,0.05475712513107611,0.013000116496254214,0.07523726167208072,0,0,1000,Exploratory conditional contrast; not causal

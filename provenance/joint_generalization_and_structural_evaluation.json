@@ -1,0 +1,61 @@
+{
+  "seed": 20261116,
+  "bootstrap_replicates": 1000,
+  "python": "3.13.18",
+  "sklearn": "1.6.1",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "inputs": {
+    "verified_predictive_evaluation.zip": "4c7436454a57c3e2029dc76dfbe994e2d1c1e6396f597f7f2d8edb7b20cbb0e3",
+    "pro_v1_predictive_evaluation.zip": "c706e2995b27c837a1a6a050e97e3e6254672aa051cea6a59981fd39ab88c710"
+  },
+  "dataset_revisions": {
+    "pro_v1": "2d52cb3df914a3fcf80c7f66738b3a88ae37fc50",
+    "modern_verified": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a"
+  },
+  "structure_requested": true,
+  "structure_coverage_gate": 0.8,
+  "structural_features": [
+    "log_files",
+    "log_dirs",
+    "log_blob_bytes",
+    "log_source_files",
+    "log_test_files",
+    "log_extensions",
+    "mean_depth"
+  ],
+  "joint_completed": true,
+  "structural_completed_protocols": [
+    {
+      "cohort": "historical_verified",
+      "protocol": "task_grouped"
+    },
+    {
+      "cohort": "historical_verified",
+      "protocol": "repository_grouped"
+    },
+    {
+      "cohort": "historical_verified",
+      "protocol": "leave_one_repository_out"
+    },
+    {
+      "cohort": "pro_v1",
+      "protocol": "task_grouped"
+    },
+    {
+      "cohort": "pro_v1",
+      "protocol": "repository_grouped"
+    },
+    {
+      "cohort": "pro_v1",
+      "protocol": "leave_one_repository_out"
+    }
+  ],
+  "limitations": [
+    "Joint evaluation allows shared repositories",
+    "Conditional one-way cluster bootstrap; no simultaneous multiway adjustment",
+    "Structural comparisons restricted to exact available snapshots",
+    "No current-tree substitution",
+    "No agent re-execution"
+  ]
+}

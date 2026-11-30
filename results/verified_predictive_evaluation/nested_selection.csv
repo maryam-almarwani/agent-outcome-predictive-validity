@@ -1,0 +1,11 @@
+cohort,protocol,fold,selected_arm,C,combined_C
+historical_verified,task_grouped,0,WordTFIDF+AgentRepo,10,10
+historical_verified,task_grouped,1,CharTFIDF+AgentRepo,1,1
+historical_verified,task_grouped,2,WordTFIDF+AgentRepo,10,10
+historical_verified,task_grouped,3,WordTFIDF+AgentRepo,1,1
+historical_verified,task_grouped,4,CharTFIDF+AgentRepo,1,1
+historical_verified,repository_grouped,0,CharTFIDF+AgentRepo,1,1
+historical_verified,repository_grouped,1,CharTFIDF+AgentRepo,1,1
+historical_verified,repository_grouped,2,WordTFIDF+AgentRepo,10,10
+historical_verified,repository_grouped,3,WordTFIDF+AgentRepo,1,1
+historical_verified,repository_grouped,4,WordTFIDF+AgentRepo,10,1

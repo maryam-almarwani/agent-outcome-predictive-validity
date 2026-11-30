@@ -1,0 +1,18 @@
+{
+  "seed": 20261116,
+  "bootstrap_replicates": 1000,
+  "input_sha256": {
+    "pro_v1": "c706e2995b27c837a1a6a050e97e3e6254672aa051cea6a59981fd39ab88c710",
+    "historical_verified": "4c7436454a57c3e2029dc76dfbe994e2d1c1e6396f597f7f2d8edb7b20cbb0e3"
+  },
+  "python": "3.13.18",
+  "sklearn": "1.6.1",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "notes": [
+    "Only missing matched-context LR arm refitted",
+    "Complete-task analysis uses fixed predictions",
+    "Post hoc unadjusted intervals",
+    "No independent agent outcome verification"
+  ]
+}

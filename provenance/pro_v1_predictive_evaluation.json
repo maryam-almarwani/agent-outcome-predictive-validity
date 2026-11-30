@@ -1,0 +1,23 @@
+{
+  "seed": 20261116,
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "datasets": "4.8.5",
+    "sentence-transformers": "5.7.0",
+    "requests": "2.32.4"
+  },
+  "cohorts": {
+    "pro_v1": 5580
+  },
+  "dataset_revisions": {
+    "pro_v1": "2d52cb3df914a3fcf80c7f66738b3a88ae37fc50",
+    "modern_verified": "c104f840cc67f8b6eec6f759ebc8b2693d585d4a"
+  },
+  "bootstrap_replicates": 1000,
+  "modern_min_date": "20260101",
+  "min_coverage": 0.8,
+  "utc": "2026-11-28T22:47:05.763656+00:00"
+}

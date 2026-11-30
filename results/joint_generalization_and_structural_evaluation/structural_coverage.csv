@@ -1,0 +1,3 @@
+cohort,tasks,total_tasks,observations,total_observations,coverage,eligible
+historical_verified,500,500,2447,2447,1.0,True
+pro_v1,729,730,5572,5580,0.9986301369863013,True

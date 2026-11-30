@@ -1,0 +1,22 @@
+stage,state,detail
+historical,loaded,2447 pairs; input SHA256=a54c89f251ac0f54e5283a129315f88fc25d636d525602253f65d8d5dd73f026
+modern_candidate,excluded,20260901_mini-v2.4.2_gemini-3-5-flash: No disjoint explicit outcome lists
+modern_candidate,excluded,20260226_mini-v2.0.0_gemini-3-pro-high: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260226_mini-v2.0.0_gemini-3-pro-high/results/results.json
+modern_candidate,excluded,20260219_mini-v2.0.0_gpt-5-2-codex: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260219_mini-v2.0.0_gpt-5-2-codex/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_minimax-2-5-high: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_minimax-2-5-high/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_kimi-k2-5-high: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_kimi-k2-5-high/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_gpt-5-mini: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_gpt-5-mini/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_gpt-5-2-high: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_gpt-5-2-high/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_glm-5-high: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_glm-5-high/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_gemini-3-flash-high: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_gemini-3-flash-high/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_deepseek-3-2-high: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_deepseek-3-2-high/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_claude-4-6-opus: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-6-opus/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_claude-4-5-sonnet-high: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-5-sonnet-high/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_claude-4-5-opus-high: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-5-opus-high/results/results.json
+modern_candidate,excluded,20260217_mini-v2.0.0_claude-4-5-haiku-high: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/SWE-bench/experiments/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/verified/20260217_mini-v2.0.0_claude-4-5-haiku-high/results/results.json
+modern,blocked,Fewer than two eligible submissions; no modern analysis
+pro,blocked,Explicit Pro per-instance verdict CSV not supplied
+historical_verified_embeddings,complete,all-MiniLM-L6-v2; pretrained encoder truncates long text
+historical_verified/task_grouped,complete,22 successful arms
+historical_verified/repository_grouped,complete,22 successful arms
+historical_verified/leave_one_repository_out,complete,20 successful arms

@@ -1,0 +1,7 @@
+stage,state,detail
+pro_v1,loaded,5580 pairs; 8 submissions; 730 tasks
+modern_verified,blocked,Insufficient multi-submission or repository/class coverage
+pro_v1_embeddings,complete,all-MiniLM-L6-v2; pretrained encoder truncates long text
+pro_v1/task_grouped,complete,22 successful arms
+pro_v1/repository_grouped,complete,22 successful arms
+pro_v1/leave_one_repository_out,complete,20 successful arms

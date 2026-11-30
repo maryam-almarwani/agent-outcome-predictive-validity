@@ -1,0 +1,17 @@
+{
+  "seed": 20261116,
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "datasets": "4.8.5",
+    "sentence-transformers": "5.7.0",
+    "requests": "2.32.4"
+  },
+  "cohorts": {},
+  "bootstrap_replicates": 1000,
+  "modern_min_date": "20260101",
+  "min_coverage": 0.8,
+  "utc": "2026-11-28T20:55:32.817957+00:00"
+}

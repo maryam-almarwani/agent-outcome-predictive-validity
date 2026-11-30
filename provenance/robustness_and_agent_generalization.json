@@ -1,0 +1,20 @@
+{
+  "seed": 20261116,
+  "bootstrap_replicates": 1000,
+  "python": "3.13.18",
+  "sklearn": "1.6.1",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "inputs": {
+    "verified_predictive_evaluation.zip": "4c7436454a57c3e2029dc76dfbe994e2d1c1e6396f597f7f2d8edb7b20cbb0e3",
+    "pro_v1_predictive_evaluation.zip": "c706e2995b27c837a1a6a050e97e3e6254672aa051cea6a59981fd39ab88c710",
+    "context_matched_evaluation.zip": "1bb4b581079e3b2cbc15a74b387e67b16301c9dada1190b49c4dfaca39788d85"
+  },
+  "limitations": [
+    "Exploratory conditional macro intervals",
+    "Coverage sensitivity retains original configurations and predictions",
+    "LOAO allows shared tasks and repositories",
+    "No new structural features",
+    "No independent agent execution or exhaustive bootstrap reproduction"
+  ]
+}

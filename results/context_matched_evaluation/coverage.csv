@@ -1,0 +1,13 @@
+cohort,protocol,scope,n,tasks,agents,repos
+pro_v1,task_grouped,all,5580,730,8,11
+pro_v1,task_grouped,complete_tasks_fixed_predictions,4456,557,8,11
+pro_v1,repository_grouped,all,5580,730,8,11
+pro_v1,repository_grouped,complete_tasks_fixed_predictions,4456,557,8,11
+pro_v1,leave_one_repository_out,all,5580,730,8,11
+pro_v1,leave_one_repository_out,complete_tasks_fixed_predictions,4456,557,8,11
+historical_verified,task_grouped,all,2447,500,5,12
+historical_verified,task_grouped,complete_tasks_fixed_predictions,2245,449,5,12
+historical_verified,repository_grouped,all,2447,500,5,12
+historical_verified,repository_grouped,complete_tasks_fixed_predictions,2245,449,5,12
+historical_verified,leave_one_repository_out,all,2447,500,5,12
+historical_verified,leave_one_repository_out,complete_tasks_fixed_predictions,2245,449,5,12

@@ -1,0 +1,7 @@
+{
+  "description": "Archive names normalized to experimental roles. Only listed internal manifests were edited to normalize input names. All other archive members retained their original bytes. Original and distributed archive SHA-256 digests are recorded separately.",
+  "modified_members": [
+    "joint_generalization_and_structural_evaluation.zip::manifest.json",
+    "robustness_and_agent_generalization.zip::manifest.json"
+  ]
+}
