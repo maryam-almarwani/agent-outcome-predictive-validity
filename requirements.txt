@@ -1,0 +1,10 @@
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+datasets==4.8.5
+sentence-transformers==5.7.0
+requests==2.32.4
+matplotlib
+PyYAML
+boto3
+huggingface-hub

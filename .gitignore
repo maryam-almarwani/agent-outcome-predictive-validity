@@ -1,0 +1,5 @@
+inputs/*.zip
+work/
+__pycache__/
+.ipynb_checkpoints/
+.env
